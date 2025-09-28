@@ -10,23 +10,23 @@ export function DashboardPageTitle({ tradePageVersion }: { tradePageVersion: num
         tradePageVersion === 1 ? (
           <>
             <Trans>
-              GMX is the utility and governance token. Accrues 30% and 27% of V1 and V2 markets generated fees,
+              COFF Token is the utility and governance token. Accrues 30% and 27% of all markets' generated fees,
               respectively.
             </Trans>
             <br />
             <Trans>
-              GLP is the liquidity provider token for GMX V1 markets. Accrues 70% of the V1 markets generated fees.
+              CFLP is the liquidity provider token for Coffhee markets. Accrues 70% of the markets' generated fees.
             </Trans>
           </>
         ) : (
           <>
             <Trans>
-              GMX is the utility and governance token. Accrues 30% and 27% of V1 and V2 markets generated fees,
+              COFF is the utility and governance token. Accrues 30% and 27% of all markets' generated fees,
               respectively.
             </Trans>
             <br />
             <Trans>
-              GM is the liquidity provider token for GMX V2 markets. Accrues 63% of the V2 markets generated fees.
+              CFLP is the liquidity provider token for Coffhee markets. Accrues 63% of the markets' generated fees.
             </Trans>
           </>
         )

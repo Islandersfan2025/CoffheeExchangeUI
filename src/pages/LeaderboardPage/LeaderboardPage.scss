@@ -8,6 +8,7 @@ $tabs-threshold: 990px;
 }
 
 .Leaderboard-Title {
+  background-color: #19836c;
   display: flex;
   justify-content: space-between;
   margin-top: 3rem;
@@ -28,6 +29,7 @@ $tabs-threshold: 990px;
 }
 
 .GlobalLeaderboards .LeaderboardContainer__competition-tabs .Tab {
+  background-color: #19836c;
   width: 40rem;
   margin: 0 auto;
   grid-auto-columns: minmax(0, 1fr);

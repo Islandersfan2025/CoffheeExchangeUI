@@ -1,6 +1,7 @@
 $app-card-padding: 1.5rem;
 
 .App {
+  background-color: #0b0b0f;
   position: relative;
   min-height: 100%;
   font-size: var(--font-size-body-medium);
@@ -82,6 +83,7 @@ $app-card-padding: 1.5rem;
 }
 
 .App-highlight-box {
+  background-color: #19836c;
   background: linear-gradient(
     45deg,
     rgba(80, 10, 245, 1) 0%,
@@ -283,6 +285,7 @@ button.App-connect-wallet:hover {
 }
 
 .App-box-solid {
+  background-color: #19836c;
   background: linear-gradient(90deg, rgba(20, 21, 38, 1) 0%, rgba(25, 27, 47, 1) 100%);
 }
 
